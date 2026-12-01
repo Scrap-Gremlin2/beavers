@@ -1,2 +1,3 @@
-# bobadrops-hackclub
-Boba drops projects
+# Boba Drops website for Hack Club
+Boba Drops project
+It is a website about beavers
