@@ -1,0 +1,16 @@
+html {
+    background-color: darkgreen;
+}
+body {
+    text-align: center;
+}
+img {
+    border-radius: 45px;
+}
+button {
+    border-radius: 30px;
+    background-color: darkgreen;
+    border-color: green;
+    font-size: 35px;
+    font-family: "Times New Roman", Times, serif;
+}
