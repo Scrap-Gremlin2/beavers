@@ -12,5 +12,15 @@ button {
     background-color: darkgreen;
     border-color: green;
     font-size: 35px;
-    font-family: "Times New Roman", Times, serif;
+    font-family: "Bitter", serif;
+    font-optical-sizing: auto;
+    font-weight: 608;
+    font-style: normal;
+}
+
+.bitter {
+  font-family: "Bitter", serif;
+  font-optical-sizing: auto;
+  font-weight: 608;
+  font-style: normal;
 }
