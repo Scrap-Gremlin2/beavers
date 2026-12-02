@@ -1,9 +1,5 @@
 html {
-    background-color: tan;
-    display: grid;
-    place-items: center;
-    min-height: 100vh; /* Makes the wrapper fill the full screen height */
-    margin: 0;
+    background-color: darkgreen;
 }
 body {
     text-align: center;
@@ -11,27 +7,17 @@ body {
     font-weight: 650;
     font-style: normal;
 }
-h1 {
-    text-align: center;
-    background-color: #478937;
-    width: 200px;
-    font-family: "Jua", sans-serif;
-    font-weight: 650;
-    font-style: normal;
-    font-size: 30px;
-}
 img {
     border-radius: 45px;
 }
 button {
-    border-radius: 30px;
-    background-color: darkgreen;
-    border-color: green;
-    font-size: 20px;
+    font-size: 35px;
     font-family: "Jua", sans-serif;
     font-weight: 650;
     font-style: normal;
-    text-align: center;
+    background-color: green;
+    border-color: darkgreen;
+    border-radius: 20px;
 }
 
 .bitter {
