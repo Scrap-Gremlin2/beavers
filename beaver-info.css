@@ -4,11 +4,13 @@ html {
 }
 button {
     font-size: 35px;
-    font-family: "Jua", sans-serif;
-    font-weight: 650;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
     font-style: normal;
-    background-color: rgb(24, 94, 24);
-    border-color: rgb(24, 94, 24);
+    font-variation-settings: "wdth" 100;
+    background-color: rgb(32, 97, 32);
+    border-color: rgb(32, 97, 32);
     border-radius: 20px;
-    border: 2px solid rgb(24, 94, 24);
+    border: 2px solid rgb(32, 97, 32);
 }

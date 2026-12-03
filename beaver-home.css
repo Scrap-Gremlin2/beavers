@@ -2,10 +2,21 @@ html {
     background-color: rgb(86, 176, 95);
     text-align: center;
 }
-body {
-    font-family: "Jua", sans-serif;
-    font-weight: 650;
+heading {
+    font-size: 60px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
     font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+body {
+    font-size: 20px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
 }
 img {
     border-radius: 45px;
@@ -13,13 +24,15 @@ img {
 }
 button {
     font-size: 35px;
-    font-family: "Jua", sans-serif;
-    font-weight: 650;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
     font-style: normal;
-    background-color: rgb(24, 94, 24);
-    border-color: rgb(24, 94, 24);
+    font-variation-settings: "wdth" 100;
+    background-color: rgb(32, 97, 32);
+    border-color: rgb(32, 97, 32);
     border-radius: 20px;
-    border: 2px solid rgb(24, 94, 24);
+    border: 2px solid rgb(32, 97, 32);
 }
 .bitter {
   font-family: "Bitter", serif;
@@ -31,4 +44,12 @@ button {
   font-family: "Jua", sans-serif;
   font-weight: 400;
   font-style: normal;
+}
+
+.sour-gummy {
+  font-family: "Sour Gummy", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 613;
+  font-style: normal;
+  font-variation-settings: "width" 100;
 }
