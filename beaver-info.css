@@ -19,3 +19,11 @@ nav {
     justify-content: center;
     align-items: center;
 }
+heading {
+    font-size: 60px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
