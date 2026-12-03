@@ -1,0 +1,14 @@
+html {
+    background-color: rgb(86, 176, 95);
+    text-align: center;
+}
+button {
+    font-size: 35px;
+    font-family: "Jua", sans-serif;
+    font-weight: 650;
+    font-style: normal;
+    background-color: rgb(24, 94, 24);
+    border-color: rgb(24, 94, 24);
+    border-radius: 20px;
+    border: 2px solid rgb(24, 94, 24);
+}
