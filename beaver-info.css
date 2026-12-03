@@ -1,6 +1,5 @@
 html {
     background-color: rgb(86, 176, 95);
-    text-align: center;
 }
 button {
     font-size: 35px;
@@ -13,4 +12,10 @@ button {
     border-color: rgb(32, 97, 32);
     border-radius: 20px;
     border: 2px solid rgb(32, 97, 32);
+}
+nav {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
 }

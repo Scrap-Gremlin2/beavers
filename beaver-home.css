@@ -1,8 +1,8 @@
 html {
     background-color: rgb(86, 176, 95);
-    text-align: center;
 }
 heading {
+    text-align: center;
     font-size: 60px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
@@ -11,6 +11,7 @@ heading {
     font-variation-settings: "wdth" 100;
 }
 body {
+    text-align: center;
     font-size: 20px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
@@ -19,8 +20,15 @@ body {
     font-variation-settings: "wdth" 100;
 }
 img {
+    text-align: center;
     border-radius: 45px;
     border: 10px solid rgb(17, 75, 17);
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
 button {
     font-size: 35px;
