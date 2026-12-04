@@ -27,3 +27,33 @@ heading {
     font-style: normal;
     font-variation-settings: "wdth" 100;
 }
+header {
+    font-size: 35px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+header2 {
+    font-size: 35px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 660;
+    font-style: oblique;
+    font-variation-settings: "wdth" 100;
+}
+p {
+    font-size: 18px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 660;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+img {
+    text-align: left;
+    border-radius: 28px;
+    border: 5px solid rgb(17, 75, 17);
+}
+
