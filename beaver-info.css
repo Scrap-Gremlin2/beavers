@@ -56,4 +56,11 @@ img {
     border-radius: 28px;
     border: 5px solid rgb(17, 75, 17);
 }
-
+header {
+    font-size: 25px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 613;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
