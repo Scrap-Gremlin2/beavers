@@ -20,6 +20,7 @@ nav {
     align-items: center;
 }
 heading {
+    text-align: center;
     font-size: 60px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
@@ -28,6 +29,7 @@ heading {
     font-variation-settings: "wdth" 100;
 }
 header {
+    text-align: center;
     font-size: 35px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
@@ -36,6 +38,7 @@ header {
     font-variation-settings: "wdth" 100;
 }
 header2 {
+    text-align: center;
     font-size: 35px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
