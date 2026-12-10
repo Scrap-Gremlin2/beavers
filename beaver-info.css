@@ -1,6 +1,5 @@
 html {
     background-color: rgb(86, 176, 95);
-    text-align: center;
 }
 button {
     font-size: 35px;
@@ -49,11 +48,6 @@ header2 {
     font-weight: 660;
     font-style: oblique;
     font-variation-settings: "wdth" 100;
-}
-body {
-    align-items: left;
-    text-align: left;
-    justify-content: left;
 }
 p {
     text-indent: 20px;
