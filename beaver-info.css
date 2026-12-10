@@ -52,8 +52,8 @@ header2 {
     font-variation-settings: "wdth" 100;
 }
 body {
-    align-items: center;
-    text-align: center;
+    align-items: left;
+    text-align: left;
 }
 p {
     text-indent: 20px;
