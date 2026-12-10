@@ -1,5 +1,8 @@
 html {
     background-color: rgb(86, 176, 95);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 button {
     font-size: 35px;
