@@ -19,6 +19,9 @@ nav {
     gap: 10px;
     justify-content: center;
     align-items: center;
+top {
+    text-align: center;
+    justify-content: center;
 }
 heading {
     justify-content: center;
