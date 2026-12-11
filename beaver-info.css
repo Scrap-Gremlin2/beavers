@@ -1,8 +1,5 @@
 html {
     background-color: rgb(86, 176, 95);
-    text-align: center;
-    justify-content: center;
-    align-items: center;
 }
 button {
     font-size: 35px;
@@ -21,6 +18,15 @@ nav {
     gap: 10px;
     justify-content: center;
     align-items: center;
+div {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 660;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
 }
 heading {
     justify-content: center;
