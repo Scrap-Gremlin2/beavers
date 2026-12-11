@@ -75,3 +75,13 @@ section {
     font-style: normal;
     font-variation-settings: "wdth" 100;
 }
+body {
+    text-align: left;
+    justify-content: left;
+    align-items: left;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 660;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
