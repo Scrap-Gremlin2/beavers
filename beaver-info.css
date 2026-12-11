@@ -31,7 +31,6 @@ heading {
     align-items: center;
     justify-content: center;
     text-align: center;
-    font-size: 60px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
     font-weight: 660;
@@ -42,7 +41,7 @@ header {
     align-items: center;
     justify-content: center;
     text-align: center;
-    font-size: 35px;
+    font-size: 60px;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
     font-weight: 660;
@@ -57,10 +56,24 @@ header2 {
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
     font-weight: 660;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+header3 {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 35px;
+    font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 660;
     font-style: oblique;
     font-variation-settings: "wdth" 100;
 }
 body {
+    text-align: left;
+    justify-content: left;
+    align-items: left;
     font-family: "Sour Gummy", sans-serif;
     font-optical-sizing: auto;
     font-weight: 660;
